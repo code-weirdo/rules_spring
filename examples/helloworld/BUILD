@@ -11,6 +11,7 @@
 #   "@rules_spring//springboot" when you consume the official release via http_archive.
 
 # load our Spring Boot rule
+load("@rules_java//java:defs.bzl", "java_library", "java_test")
 load("//springboot:springboot.bzl", "springboot")
 
 # dependencies from other packages in the workspace

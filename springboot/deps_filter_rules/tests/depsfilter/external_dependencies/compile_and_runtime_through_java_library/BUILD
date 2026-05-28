@@ -1,3 +1,4 @@
+load("@rules_java//java:defs.bzl", "java_library", "java_test")
 load("//springboot/deps_filter_rules:deps_filter.bzl", "deps_filter")
 load(
     "//springboot/deps_filter_rules/tests/depsfilter/external_dependencies/compile_and_runtime_through_java_library:compile_and_runtime_test.bzl",

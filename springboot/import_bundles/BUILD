@@ -6,10 +6,11 @@
 #
 
 # List of standard imports bundles that most/all Spring Boot app will need.
+load("@rules_java//java:defs.bzl", "java_library")
 
-java_import(
+java_library(
     name = "springboot_required_deps",
-    jars = [],
+    deps = [],
     visibility = ["//visibility:public"],
     exports = [
         "@maven//:org_springframework_boot_spring_boot",

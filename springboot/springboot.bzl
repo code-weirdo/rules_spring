@@ -25,6 +25,7 @@
 # /BOOT-INF/lib/*.jar                          <-- all upstream transitive dependency jars must be here (except spring-boot-loader)
 # /org/springframework/boot/loader
 # /org/springframework/boot/loader/**/*.class  <-- the Spring Boot Loader classes must be here
+load("@rules_java//java:defs.bzl", "java_binary", "java_common", "JavaInfo")
 
 # ***************************************************************
 # Dependency Aggregator Rule
@@ -698,7 +699,7 @@ def springboot(
     # Making the springboot rule itself executable is not recognized by IntelliJ
     # (because IntelliJ doesn't know how to handle the springboot rule type or
     # because of a misconfiguration on our end?)
-    native.java_binary(
+    java_binary(
         name = apprun_rule,
         main_class = boot_app_class,
         runtime_deps = java_deps,

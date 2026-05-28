@@ -1,4 +1,5 @@
 load("@bazel_tools//tools/jdk:toolchain_utils.bzl", "find_java_toolchain")
+load("@rules_java//java:defs.bzl", "java_common", "JavaInfo")
 
 def _filter_deps(deps_list, excludes, ctx, is_compile_time = False):
     """

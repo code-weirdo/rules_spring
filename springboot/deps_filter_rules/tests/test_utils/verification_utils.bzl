@@ -1,4 +1,5 @@
 load("@bazel_skylib//lib:unittest.bzl", "asserts")
+load("@rules_java//java:defs.bzl", "JavaInfo")
 
 def verify_jars(env, actual_jars, expected_jars, jar_field):
     expected_jars = sorted(expected_jars)

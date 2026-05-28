@@ -10,6 +10,7 @@
 
 # See the README.md file for detailed usage instructions.
 
+load("@rules_java//java:defs.bzl", "java_binary", "java_library")
 load("@rules_python//python:defs.bzl", "py_binary", "py_test")
 load("@rules_license//rules:license.bzl", "license")
 

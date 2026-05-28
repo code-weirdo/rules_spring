@@ -1,5 +1,6 @@
-package(default_visibility = ["//visibility:public"])
+load("@rules_java//java:defs.bzl", "java_library")
 
+package(default_visibility = ["//visibility:public"])
 java_library(
     name = "test_utils",
     srcs = glob(["src/test/java/**/*.java"]),

@@ -1,4 +1,5 @@
 load("@bazel_skylib//lib:unittest.bzl", "asserts", "unittest")
+load("@rules_java//java:defs.bzl", "JavaInfo")
 load("//springboot/deps_filter_rules:deps_filter.bzl", "deps_filter")
 load("//springboot/deps_filter_rules/tests/test_utils:verification_utils.bzl",
         "verify_jars", 

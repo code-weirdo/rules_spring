@@ -1,3 +1,5 @@
+load("@rules_java//java:defs.bzl", "java_common", "JavaInfo")
+
 def _depaggregator_rule_impl(merged, ctx):
     """
     This method processes declared deps and their transitive closures 
